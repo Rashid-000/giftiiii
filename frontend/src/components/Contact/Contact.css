@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@500&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css');
+
+.contact-section {
+  padding: 0 1rem 2rem; /* No top padding */
+  margin-top: 0; /* No top margin */
+  background: linear-gradient(to bottom, #F8F9FC, #E8D8F3); /* Gifty gradient background */
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-header {
+  margin: 0 0 1.5rem; /* No top margin */
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2D1B69;
+  margin: 0 0 0.5rem; /* No top margin */
+  position: relative;
+}
+
+.contact-title::after {
+  content: '';
+  display: block;
+  width: 200px; /* Consistent with other sections */
+  height: 3px;
+  background: linear-gradient(to right, #E83E8C, #6F42C1);
+  margin: 0.5rem auto;
+}
+
+.contact-subtitle {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.1rem;
+  color: #6C757D;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-content {
+  display: flex;
+  gap: 1.2rem; /* Reduced gap */
+  justify-content: center;
+  align-items: stretch;
+}
+
+.card {
+  flex: 0 1 400px; /* Smaller width */
+  max-width: 400px;
+  background-color: #ffffff;
+  padding: 1.2rem; /* Reduced padding */
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 2px solid transparent;
+  background-image: linear-gradient(#ffffff, #ffffff), linear-gradient(to right, #E83E8C, #6F42C1);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  animation: fadeIn 0.5s ease-in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px; /* Smaller height */
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(232, 62, 140, 0.3);
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 20px;
+  background: #FFD166;
+  clip-path: polygon(0% 0%, 100% 0%, 80% 100%, 20% 100%);
+  z-index: 1;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.form-group {
+  margin-bottom: 0.8rem; /* Reduced margin */
+  text-align: left;
+}
+
+.form-group label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem; /* Reduced font size */
+  font-weight: 600;
+  color: #2D1B69;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem; /* Reduced padding */
+  border: 1px solid #DEE2E6;
+  border-radius: 0.375rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem; /* Reduced font size */
+  color: #2D1B69;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #E83E8C;
+  box-shadow: 0 0 5px rgba(232, 62, 140, 0.3);
+}
+
+.form-group textarea {
+  resize: vertical;
+  flex-grow: 1;
+}
+
+.submit-btn {
+  background-color: #E83E8C;
+  color: #ffffff;
+  padding: 0.6rem 1.2rem; /* Reduced padding */
+  border: none;
+  border-radius: 0.5rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem; /* Reduced font size */
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 0.6rem;
+}
+
+.submit-btn:hover {
+  background-color: #C2185B;
+}
+
+.status-message {
+  margin-top: 0.6rem;
+  font-size: 0.8rem; /* Reduced font size */
+  font-family: 'Montserrat', sans-serif;
+}
+
+.status-message.success {
+  color: #28A745;
+}
+
+.status-message.error {
+  color: #DC3545;
+}
+
+.contact-info {
+  text-align: left;
+}
+
+.info-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; /* Reduced font size */
+  font-weight: 600;
+  color: #2D1B69;
+  margin-bottom: 0.6rem;
+}
+
+.info-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem; /* Reduced font size */
+  color: #6C757D;
+  margin-bottom: 1rem;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.info-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem; /* Reduced font size */
+  color: #2D1B69;
+  margin-bottom: 0.6rem;
+}
+
+.info-list i {
+  color: #6F42C1;
+  font-size: 1rem; /* Reduced icon size */
+}
+
+.social-links {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-start;
+}
+
+.social-links a {
+  color: #6F42C1;
+  font-size: 1.2rem; /* Reduced icon size */
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #FFD166;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .card {
+    flex: 1;
+    max-width: 100%;
+    min-height: 280px; /* Smaller height */
+  }
+
+  .contact-title {
+    font-size: 2rem;
+  }
+
+  .contact-subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 0 0.8rem 1.5rem;
+  }
+
+  .contact-title {
+    font-size: 1.8rem;
+  }
+
+  .contact-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .info-title {
+    font-size: 1.2rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.75rem;
+  }
+
+  .submit-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .card {
+    min-height: 260px; /* Smaller height */
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 0 0.6rem 1rem;
+  }
+
+  .contact-title {
+    font-size: 1.5rem;
+  }
+
+  .contact-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .card {
+    padding: 1rem;
+    min-height: auto;
+  }
+
+  .info-title {
+    font-size: 1.1rem;
+  }
+
+  .info-list li {
+    font-size: 0.75rem;
+  }
+
+  .info-list i {
+    font-size: 0.9rem;
+  }
+
+  .social-links a {
+    font-size: 1rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .contact-title::after {
+    width: 60px; /* Smaller underline for mobile */
+  }
+}

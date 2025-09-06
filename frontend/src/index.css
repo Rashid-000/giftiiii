@@ -1,0 +1,15 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #4f46e5 #f1f1f1;
+}
+
+/* Body padding to account for fixed header */
+body {
+  padding-top: 0; /* Remove if you have content below header */
+}

@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@500&display=swap');
+
+.featured-products {
+  padding: 0 1rem 2rem; /* No top padding, reduced bottom padding */
+  margin-top: 0; /* Ensure no top margin */
+  background: linear-gradient(to bottom, #F8F9FC, #E8D8F3); /* Same as Category section */
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  
+}
+
+.featured-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2D1B69;
+  margin: 0 0 0.8rem 0;
+  position: relative;
+  padding-bottom: 0.2rem;
+}
+
+.featured-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 3px;
+  background: linear-gradient(to right, #E83E8C, #6F42C1);
+}
+
+.featured-subtitle {
+  font-family: sans-serif;
+  font-size: 1.1rem;
+  color: #6C757D;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); /* Smaller card width */
+  gap: 1rem; /* Reduced gap */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #DEE2E6;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  color: #2D1B69;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(to bottom, #E83E8C, #6F42C1);
+}
+
+.product-card:hover .product-name,
+.product-card:hover .product-price {
+  color: #F8F9FC;
+}
+
+.product-card:hover .add-to-cart-btn {
+  background-color: #C2185B; /* Darker pink on hover */
+  color: #F8F9FC;
+}
+
+.product-image img {
+  width: 100%;
+  height: 200px; /* Reduced image height */
+  object-fit: cover;
+  border-bottom: 2px solid #E83E8C;
+}
+
+.product-details {
+  padding: 0.0rem; /* Reduced padding */
+}
+
+.product-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.1rem; /* Reduced size */
+  font-weight: 500;
+  color: #2D1B69;
+  margin: 0.1rem 0;
+}
+
+.product-price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.3rem; /* Reduced size */
+  font-weight: 600;
+  color: #E83E8C;
+  margin-bottom: 0.3rem;
+}
+
+.add-to-cart-btn {
+  background-color: #E83E8C;
+  color: #ffffff;
+  border: none;
+  padding: 0.2rem 0.4rem; /* Smaller padding */
+  border-radius: 0.4rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.4rem; /* Smaller font */
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  width: 100%; /* Full width for consistency */
+}
+
+.add-to-cart-btn:hover {
+  background-color: #C2185B;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .featured-title {
+    font-size: 1.8rem;
+  }
+
+  .featured-subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .featured-title {
+    font-size: 1.6rem;
+  }
+
+  .featured-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .product-image img {
+    height: 140px;
+  }
+
+  .product-name {
+    font-size: 0.8rem;
+  }
+
+  .product-price {
+    font-size: 0.7rem;
+  }
+
+  .add-to-cart-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-title {
+    font-size: 1.4rem;
+  }
+
+  .featured-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .product-image img {
+    height: 120px;
+  }
+
+  .product-name {
+    font-size: 0.7rem;
+  }
+
+  .product-price {
+    font-size: 0.6rem;
+  }
+
+  .add-to-cart-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.6rem;
+  }
+
+  .featured-title::after {
+    width: 60px;
+  }
+}
